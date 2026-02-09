@@ -1,5 +1,5 @@
 type ActivityProps = {
-    activities: string[];
+    activities: string;
    };
    function ActivityList({ activities }: ActivityProps) {
     return <p><strong>Activities: </strong>{activities} </p>;
