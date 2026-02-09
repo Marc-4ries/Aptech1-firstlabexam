@@ -7,7 +7,7 @@ type MemberProps = {
     email: string;
     phone: string;
     position: string;
-    activities: string[];
+    activities: string;
    };
    const MemberCard = ({
     name,
